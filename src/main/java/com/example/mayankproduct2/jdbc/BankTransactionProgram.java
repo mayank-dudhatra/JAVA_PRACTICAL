@@ -9,7 +9,7 @@ import java.util.Scanner;
 
 public class BankTransactionProgram {
 
-	private static final String JDBC_URL = "jdbc:mysql://localhost:3306/lenden";
+	private static final String JDBC_URL = "jdbc:mysql://localhost:3306/lenden2";
 	private static final String JDBC_USER = "root";
 	private static final String JDBC_PASSWORD = "";
 	private static final int TARGET_ACCOUNT_NUMBER = 102;
